@@ -1,4 +1,4 @@
-_# Tech writer test task_
+## Tech writer test task
 
 _Create a document with the functional description of https://www.optibet.lv/en/sport page from user perspective, including following processes:_
 
