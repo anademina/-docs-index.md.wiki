@@ -23,10 +23,10 @@ Users can filter events by selecting:
 
 ### Placing a bet
 1. To place a bet, user clicks on the odds value they wish to select in the main menu
-2. The bet is added to the betslip and is displayed in the sidebar in the right corner of a page
-3. Next user can select the type of a bet - single, multi, or system (If user decides to predict an outcome of only one event, a single bet is selected. If the user combines selections by choosing two or more bets, the selection automatically changes into Multi)
-4. Users can manage the stake on their bets by tapping on the corresponding number in the same sidebar or double the number by 5
-5. To confirm placing the bet, user clicks on “Place bet” button and continues the registration process
+1. The bet is added to the betslip and is displayed in the sidebar in the right corner of a page
+1. User can select the type of a bet - single, multi, or system (If user decides to predict an outcome of only one event, a single bet is selected. If the user combines selections by choosing two or more bets, the selection automatically changes into Multi)
+1. Users can manage the stake on their bets by tapping on the corresponding number in the same sidebar or double the number by 5
+1. To confirm placing the bet, user clicks on “Place bet” button and continues the registration process
 
 ## Functional requirements of a home device
 ### Basic requirements for a kitchen blender
@@ -39,13 +39,13 @@ Users can filter events by selecting:
 1. It must be easy to separate changeable parts and put them back together (after washing, for example)
 
 
-A feature description: Pulse button
+### A feature description: Pulse button
 Pulse function might be used in cases when ingredients require long bursts of power, for example, when dealing with rough ingredients (frozen food items). The reason why it’s more effective than just increasing the speed manually on the control switch is because it wastes no seconds in between switching from speed to stop.
 
-User Story
-When the user pushes a button to start the blender, the motor must begin to turn the blades
-When the user adjusts the speed setting from the control switch, blender must change the speed accordingly
-In case user requires the highest speed, the Pulse switch must be performed
-When user presses on the Pulse button, it works on the highest speed 
-Once the user releases the button, it stops immediately
+### User Story
+1. When the user pushes a button to start the blender, the motor must begin to turn the blades
+1. When the user adjusts the speed setting from the control switch, blender must change the speed accordingly
+1. In case user requires the highest speed, the Pulse switch must be performed
+1. When user presses on the Pulse button, it works on the highest speed 
+1. Once the user releases the button, it stops immediately
 
