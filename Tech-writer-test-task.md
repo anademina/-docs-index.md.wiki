@@ -26,7 +26,7 @@ The page is available in English, Latvian, and Russian.
 1. To place a bet, сhoose the sport you wish to bet on from the list on the left of the page
 1. Click on the odds value you wish to bet on in the main menu
 1. If the bet was successfully added to the betslip, you will see it displayed in the betting coupon on the right side
-1. Select the type of a bet - single, multi, or system. If you decide to predict an outcome of only one event, select a single bet. If you wish to combine selections by choosing two or more bets, the selection will automatically change into Multi.
+1. Select the type of a bet - single, multi, or system. If you decide to predict an outcome of only one event, select a single bet. If you wish to combine selections by choosing two or more bets, the selection will automatically change into Multi
 1. You can manage the stake on your bets by tapping on the corresponding number in the same sidebar or double the number by 5
 1. To confirm your bet, click on the “Place bet” button and continue with the registration process
  
@@ -36,7 +36,7 @@ The page is available in English, Latvian, and Russian.
 1. The blender must let the customer turn solid food items into liquids
 1. The blender must be able to grind nuts, cereals, coffee beans
 1. The blender must be able to handle large quantities of food
-1. The blender must let the customer use it as a mixer
+1. The blender must be able to function as a mixer
 1. When connected to the power source, the blender must be ready for use
 
 ### A new feature description: Pulse button
