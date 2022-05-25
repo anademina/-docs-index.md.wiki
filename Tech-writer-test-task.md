@@ -12,7 +12,9 @@ The list of sports is available on the left side of the page, and the bet slip i
 * type of event (top events, upcoming, LIVE streaming)
 * all events or separate events (football, ice hockey, basketball, tennis, etc.)
 * condition for the events display (draw no bet, double chance, handicap, over/under, match+over/under)
+
 If you login into the system, you can watch live streams and place your bets while watching.
+
 The page is available in English, Latvian, and Russian.
  
 ### Placing a bet
