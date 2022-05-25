@@ -1,6 +1,8 @@
 ## Tech writer test task
 _Create a document with the functional description of https://www.optibet.lv/en/sport page from user perspective, including following processes:_
+
 _events view and event selecting 
+
 making a bet (before the moment of required login/signup)_
 
 _Create a document with the functional requirements of any simple home device (it could be a toaster or any other subject if you know how it works). You can imagine new feature or create a requirement for the existing one._
