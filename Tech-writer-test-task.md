@@ -1,6 +1,5 @@
-## # Tech writer test task
-_Create a document with the functional description of https://www.optibet.lv/en/sport page from user perspective, including following processes:
-_
+## Tech writer test task
+_Create a document with the functional description of https://www.optibet.lv/en/sport page from user perspective, including following processes:_
 _events view and event selecting 
 making a bet (before the moment of required login/signup)_
 
